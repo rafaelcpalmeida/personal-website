@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Rafael Almeida</title>
+  <meta name="description" content="Background, engineering trajectory, homelab, and public talks archive of Rafael Almeida, Senior Tech Lead at Cisco and MSc AI researcher in Northern Portugal." />
+  <link rel="canonical" href="https://rafaelalmeida.pt/about/" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title="Rafael Almeida — Writing" href="../feed.xml" />
+  <meta name="theme-color" content="#f7efdd" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="About — Rafael Almeida" />
+  <meta property="og:description" content="Engineering background, platform work, and LLM observability research of Rafael Almeida, Senior Tech Lead at Cisco in Northern Portugal." />
+  <meta property="og:url" content="https://rafaelalmeida.pt/about/" />
+  <meta property="og:site_name" content="Rafael Almeida" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@rafaelcpalmeida" />
+
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="back-link" href="../">
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M12.5 8h-9M7.5 4l-4 4 4 4"/></svg>
+        <span>Home</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../#patchbay">Patchbay</a>
+        <a href="../#writing">Writing</a>
+        <a href="./" aria-current="page">About</a>
+        <a href="../feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell about-hero" aria-labelledby="about-heading">
+      <div>
+        <h1 id="about-heading">About<span class="hero-dot">.</span></h1>
+        <p class="hero-thesis">Senior Tech Lead at Cisco &middot; MSc AI Researcher &middot; Northern Portugal</p>
+
+        <div class="prose">
+          <p>
+            I&rsquo;m a Senior Tech Lead at Cisco working on AI systems architecture and infrastructure. Code generation is no longer the bottleneck; verification is. My focus is deciding what engineering teams can safely delegate to agents, building independent checks that prove a change works, and keeping deterministic guardrails in front of production.
+          </p>
+          <p>
+            Alongside work, I&rsquo;m studying for an MSc in Artificial Intelligence at the University of Liverpool. My research tackles end-to-end observability for production LLM serving: tracking TTFT, TPOT, and throughput SLOs, and finding which signals isolate internal KV cache pressure from external GPU contention under load. I benchmark on a single GPU before adding a second one, and I treat negative results as worth documenting.
+          </p>
+
+          <h2 class="about-prose-subhead">How I got here</h2>
+          <p>
+            I started around 2003&ndash;2004 by taking apart a Pentium 4 with 1&nbsp;GB of RAM, reinstalling Windows XP, and writing Visual Basic and PHP in high school. Professionally, I moved from web applications and APIs into AWS and Terraform, Kubernetes, GitOps, CI/CD, security, and observability.
+          </p>
+          <p>
+            A turning point was building an on-premise Kubernetes inference cluster from bare metal with Diogo at Deeper Insights. We wired the rack ourselves and grew it from two consumer RTX 3060s through 4090s to an A100. Later on, I spent time in people management and realized I contribute more close to architecture, measurement, and shared developer infrastructure. I moved back to hands-on engineering deliberately.
+          </p>
+
+          <h2 class="about-prose-subhead">How I work</h2>
+          <p>
+            I dislike manual work that repeats on a schedule. Whether it&rsquo;s release engineering, environment setup, or household restocking, I prefer wiring a dependable process once and moving on. In engineering teams, that means enforcing standards through CI and shared runners instead of wiki pages. It also means setting clear stop conditions on automated loops and preferring simple topologies you can debug at 2&nbsp;a.m.
+          </p>
+
+          <h2 class="about-prose-subhead">Off the clock</h2>
+          <p>
+            I live in Northern Portugal with my family. At home I keep a compact 10-inch network rack and a local GPU workstation (Titan) for experiments, tucked next to a wooden wine rack. Away from screens, I help my father-in-law with the family winemaking, cook over wood fire for 15&ndash;30 guests, and appreciate a good whisky. I also founded a small craft beer brand, <a href="https://cervejaordem.pt">Ordem</a>, currently on hold while our kids are young.
+          </p>
+        </div>
+      </div>
+
+      <figure class="lab-pass">
+        <span class="lab-pass-clip" aria-hidden="true"></span>
+        <img src="../assets/profile.jpg" alt="Portrait of Rafael Almeida" width="800" height="800" />
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="snapshot-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 id="snapshot-title">Current Focus</h2>
+        </div>
+
+        <dl class="facts">
+          <div class="fact">
+            <dt>Role</dt>
+            <dd>Senior Tech Lead at Cisco: AI Systems Architecture, LLM Infrastructure &amp; Observability</dd>
+          </div>
+          <div class="fact">
+            <dt>Research</dt>
+            <dd>MSc Artificial Intelligence, University of Liverpool (in progress)</dd>
+          </div>
+          <div class="fact">
+            <dt>Based in</dt>
+            <dd>Northern Portugal (Europe/Lisbon)</dd>
+          </div>
+          <div class="fact">
+            <dt>Contact</dt>
+            <dd><a href="mailto:rafael@rafaelalmeida.pt">rafael@rafaelalmeida.pt</a> &middot; <a href="https://x.com/rafaelcpalmeida">@rafaelcpalmeida</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="talks" aria-labelledby="talks-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <h2 id="talks-title">Talks, Workshops &amp; Community</h2>
+            <p class="section-sub">I founded and organized the <strong>Hello World</strong> tech conference in Porto (<a href="https://hackernoon.com/what-ive-learned-from-organizing-a-tech-conf-78b2112def6f">notes on what I learned</a>). Below are slides and repos from earlier talks and workshops.</p>
+          </div>
+        </div>
+
+        <ul class="ledger">
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2016-11-26">2016-11-26</time>
+            <a class="ledger-title" href="https://github.com/rafaelcpalmeida/Word-Highlighter">
+              Building a Chrome extension<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Chrome Extensions Workshop &middot; LCD Porto</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2016-05-29">2016-05-29</time>
+            <a class="ledger-title" href="https://speakerdeck.com/rafaelcpalmeida/vagrant-o-que-e-e-porque-deverias-estar-a-usar">
+              Vagrant: o que &eacute; e porque deverias estar a usar<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Cherry Pick Porto &middot; ISEP</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2016-02-10">2016-02-10</time>
+            <a class="ledger-title" href="https://speakerdeck.com/rafaelcpalmeida/seguranca-nos-emails">
+              Seguran&ccedil;a nos emails<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Hello World 2016 &middot; UFP</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2015-11-27">2015-11-27</time>
+            <a class="ledger-title" href="https://speakerdeck.com/rafaelcpalmeida/a-evolucao-do-programador">
+              A evolu&ccedil;&atilde;o do programador<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">INFx &middot; CLSML</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2015-04-23">2015-04-23</time>
+            <a class="ledger-title" href="https://speakerdeck.com/rafaelcpalmeida/aquilo-que-deverias-saber-quando-acabas-a-licenciatura">
+              Aquilo que deverias saber quando acabas a licenciatura<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Dia de Inform&aacute;tica &middot; UFP</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>&copy; 2027 Rafael Almeida</span>
+    <div class="footer-links">
+      <a href="../">Home</a>
+      <a href="https://x.com/rafaelcpalmeida">X</a>
+      <a href="https://github.com/rafaelcpalmeida">GitHub</a>
+      <a href="https://www.linkedin.com/in/rafaelcpalmeida">LinkedIn</a>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </footer>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>

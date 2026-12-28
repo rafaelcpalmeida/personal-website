@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rafael Almeida — AI Systems Engineering</title>
+    <link>https://rafaelalmeida.pt/</link>
+    <atom:link href="https://rafaelalmeida.pt/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Experiments, engineering decisions, and lessons on reliable AI systems, LLM observability, GitOps, and automation.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 17:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Safely handle secrets on your GitOps flow using ArgoCD and Helm</title>
+      <link>https://rafaelcpalmeida.medium.com/safely-handle-secrets-on-your-gitops-flow-using-argocd-and-helm-649d48deaebd</link>
+      <guid isPermaLink="true">https://rafaelcpalmeida.medium.com/safely-handle-secrets-on-your-gitops-flow-using-argocd-and-helm-649d48deaebd</guid>
+      <pubDate>Tue, 18 Jan 2022 00:46:36 +0000</pubDate>
+      <description>Handling secrets safely in a GitOps pipeline with ArgoCD and Helm (Medium).</description>
+    </item>
+    <item>
+      <title>Managing multiple Git configurations</title>
+      <link>https://dev.to/rafaelcpalmeida/managing-multiple-git-configurations-1gdh</link>
+      <guid isPermaLink="true">https://dev.to/rafaelcpalmeida/managing-multiple-git-configurations-1gdh</guid>
+      <pubDate>Wed, 25 Nov 2020 00:00:00 +0000</pubDate>
+      <description>Separating personal and work Git identities with conditional includes (DEV.to).</description>
+    </item>
+    <item>
+      <title>Seamless CI/CD with Jenkins + Helm and Kubernetes</title>
+      <link>https://dev.to/sword-health/seamless-ci-cd-with-jenkins-helm-and-kubernetes-5e00</link>
+      <guid isPermaLink="true">https://dev.to/sword-health/seamless-ci-cd-with-jenkins-helm-and-kubernetes-5e00</guid>
+      <pubDate>Wed, 02 Oct 2019 00:00:00 +0000</pubDate>
+      <description>End-to-end Kubernetes deployment pipeline using Jenkins and Helm (DEV.to).</description>
+    </item>
+    <item>
+      <title>Enhancing your Git commit messages</title>
+      <link>https://dev.to/rafaelcpalmeida/enhancing-your-git-commit-messages-3mk7</link>
+      <guid isPermaLink="true">https://dev.to/rafaelcpalmeida/enhancing-your-git-commit-messages-3mk7</guid>
+      <pubDate>Thu, 25 Jul 2019 00:00:00 +0000</pubDate>
+      <description>Practical conventions and hooks for clearer, more useful Git commit history (DEV.to).</description>
+    </item>
+    <item>
+      <title>Automate your Slack interactions</title>
+      <link>https://hackernoon.com/automate-your-slack-interactions-941237535c48</link>
+      <guid isPermaLink="true">https://hackernoon.com/automate-your-slack-interactions-941237535c48</guid>
+      <pubDate>Wed, 24 Oct 2018 16:10:46 +0000</pubDate>
+      <description>Automating Slack status and messages when closing a laptop (Hackernoon).</description>
+    </item>
+    <item>
+      <title>Using Ruby on Rails 5.2 Active Storage</title>
+      <link>https://tech.new-work.se/using-ruby-on-rails-5-2-active-storage-598982e99fb1</link>
+      <guid isPermaLink="true">https://tech.new-work.se/using-ruby-on-rails-5-2-active-storage-598982e99fb1</guid>
+      <pubDate>Fri, 05 Oct 2018 21:27:36 +0000</pubDate>
+      <description>Managing file uploads with Ruby on Rails 5.2 Active Storage (XING Engineering blog).</description>
+    </item>
+    <item>
+      <title>What I've learned from organizing a Tech Conf</title>
+      <link>https://hackernoon.com/what-ive-learned-from-organizing-a-tech-conf-78b2112def6f</link>
+      <guid isPermaLink="true">https://hackernoon.com/what-ive-learned-from-organizing-a-tech-conf-78b2112def6f</guid>
+      <pubDate>Mon, 19 Feb 2018 21:47:44 +0000</pubDate>
+      <description>Lessons from organizing a local tech conference (Hackernoon).</description>
+    </item>
+    <item>
+      <title>Symmetric and asymmetric encryption</title>
+      <link>https://hackernoon.com/symmetric-and-asymmetric-encryption-5122f9ec65b1</link>
+      <guid isPermaLink="true">https://hackernoon.com/symmetric-and-asymmetric-encryption-5122f9ec65b1</guid>
+      <pubDate>Fri, 29 Dec 2017 17:24:17 +0000</pubDate>
+      <description>Practical introduction to symmetric and asymmetric encryption fundamentals (Hackernoon).</description>
+    </item>
+    <item>
+      <title>HTTP Methods and why you should be using them on your API</title>
+      <link>https://dev.to/rafaelcpalmeida/http-methods-and-why-you-should-be-using-them-on-your-api-4bfh</link>
+      <guid isPermaLink="true">https://dev.to/rafaelcpalmeida/http-methods-and-why-you-should-be-using-them-on-your-api-4bfh</guid>
+      <pubDate>Mon, 04 Dec 2017 15:28:15 +0000</pubDate>
+      <description>Why REST APIs benefit from using standard HTTP method semantics properly (DEV.to).</description>
+    </item>
+  </channel>
+</rss>

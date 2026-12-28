@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafael Almeida — AI Systems Engineer</title>
+  <meta name="description" content="AI systems engineer in Northern Portugal. Senior Tech Lead at Cisco, MSc AI researcher in LLM observability at the University of Liverpool. Automation, verification, and local hardware." />
+  <link rel="canonical" href="https://rafaelalmeida.pt/" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title="Rafael Almeida — Writing" href="./feed.xml" />
+  <meta name="theme-color" content="#f7efdd" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rafael Almeida — AI Systems Engineer" />
+  <meta property="og:description" content="I automate what repeats and verify what matters. Senior Tech Lead at Cisco and MSc AI researcher in LLM observability." />
+  <meta property="og:url" content="https://rafaelalmeida.pt/" />
+  <meta property="og:site_name" content="Rafael Almeida" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@rafaelcpalmeida" />
+  <meta name="twitter:title" content="Rafael Almeida — AI Systems Engineer" />
+  <meta name="twitter:description" content="AI systems engineer in Northern Portugal. Testing what we delegate to AI, diagnosing real failures, and keeping production systems reliable." />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rafael Almeida",
+    "url": "https://rafaelalmeida.pt/",
+    "jobTitle": "Senior Tech Lead",
+    "worksFor": { "@type": "Organization", "name": "Cisco" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Liverpool" },
+    "address": { "@type": "PostalAddress", "addressRegion": "Norte", "addressCountry": "PT" },
+    "sameAs": [
+      "https://x.com/rafaelcpalmeida",
+      "https://github.com/rafaelcpalmeida",
+      "https://www.linkedin.com/in/rafaelcpalmeida"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--overlay">
+    <div class="shell header-inner">
+      <span class="porto-clock" id="porto-clock" aria-label="Local time in Portugal">PT &middot; WET</span>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#patchbay">Patchbay</a>
+        <a href="#writing">Writing</a>
+        <a href="./about/">About</a>
+        <a href="./feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-band" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/hero-bench.jpg" alt="" width="1408" height="768" fetchpriority="high" />
+      </div>
+
+      <div class="shell">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <h1 id="hero-title">Rafael<br />Almeida<span class="hero-dot">.</span></h1>
+            <p class="hero-thesis">I automate what repeats and verify what matters.</p>
+            <p class="hero-lead">
+              AI systems engineer in Northern Portugal. Senior Tech Lead at Cisco and MSc AI researcher in LLM observability at the University of Liverpool. I focus on testing what we delegate to AI, diagnosing real failures, and keeping production systems reliable.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#patchbay">
+                <span>Plug into the rack</span>
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M4 8.5l4 4 4-4"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="./about/">About &amp; talks</a>
+            </div>
+
+            <div class="hero-meta-links" aria-label="Profiles">
+              <a href="https://x.com/rafaelcpalmeida" rel="me">X / @rafaelcpalmeida</a>
+              <a href="https://github.com/rafaelcpalmeida" rel="me">GitHub</a>
+              <a href="https://www.linkedin.com/in/rafaelcpalmeida" rel="me">LinkedIn</a>
+              <a href="mailto:rafael@rafaelalmeida.pt">rafael@rafaelalmeida.pt</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-mobile-plate">
+          <img src="./assets/hero-bench.jpg" alt="Warm illustration of Rafael's 10-inch homelab mini rack, workstation tower, copper Ethernet cable, crimper, and whisky glass on a walnut shelf in Northern Portugal." width="1408" height="768" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="patchbay" aria-labelledby="patchbay-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <h2 id="patchbay-title">The 10-inch Patchbay</h2>
+            <p class="section-sub">Pick a port, or press <kbd>1</kbd>&ndash;<kbd>6</kbd>, to patch into each topic.</p>
+          </div>
+          <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6.5h2.5L9 3.5v9l-3.5-3H3v-3Z"/><path d="M11.5 6.2a2.6 2.6 0 0 1 0 3.6"/></svg>
+            <span id="sound-label">Click sound: Off</span>
+          </button>
+        </div>
+
+        <div class="rack-stage" id="rack-stage">
+          <div class="patchbay-unit">
+            <div class="rack-ear" aria-hidden="true">
+              <span class="rack-screw"></span>
+              <span class="rack-screw"></span>
+            </div>
+
+            <div class="patchbay-face">
+              <div class="patchbay-strip">
+                <span class="patchbay-model">RACKMATE-T1 &middot; 10&Prime; 8U</span>
+                <span class="patchbay-hint" id="patch-status">LINK UP &middot; PORT 01</span>
+              </div>
+
+              <div class="patch-ports" role="tablist" aria-label="Patchbay channels">
+                <button class="port-btn" type="button" role="tab" id="tab-01" aria-controls="panel-01" aria-selected="true" data-port="01">
+                  <span class="port-led" aria-hidden="true"></span>
+                  <svg class="rj45-jack" viewBox="0 0 40 32" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#0d0b09" stroke="#625548" stroke-width="1.5"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#211c17"/>
+                    <path d="M13 8v6M16 8v6M19 8v6M22 8v6M25 8v6M28 8v6" stroke="#d49b4b" stroke-width="1.4"/>
+                  </svg>
+                  <span class="port-num">01</span>
+                  <span class="port-label">AI Systems</span>
+                </button>
+
+                <button class="port-btn" type="button" role="tab" id="tab-02" aria-controls="panel-02" aria-selected="false" tabindex="-1" data-port="02">
+                  <span class="port-led" aria-hidden="true"></span>
+                  <svg class="rj45-jack" viewBox="0 0 40 32" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#0d0b09" stroke="#625548" stroke-width="1.5"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#211c17"/>
+                    <path d="M13 8v6M16 8v6M19 8v6M22 8v6M25 8v6M28 8v6" stroke="#d49b4b" stroke-width="1.4"/>
+                  </svg>
+                  <span class="port-num">02</span>
+                  <span class="port-label">LLM Observability</span>
+                </button>
+
+                <button class="port-btn" type="button" role="tab" id="tab-03" aria-controls="panel-03" aria-selected="false" tabindex="-1" data-port="03">
+                  <span class="port-led" aria-hidden="true"></span>
+                  <svg class="rj45-jack" viewBox="0 0 40 32" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#0d0b09" stroke="#625548" stroke-width="1.5"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#211c17"/>
+                    <path d="M13 8v6M16 8v6M19 8v6M22 8v6M25 8v6M28 8v6" stroke="#d49b4b" stroke-width="1.4"/>
+                  </svg>
+                  <span class="port-num">03</span>
+                  <span class="port-label">Automation</span>
+                </button>
+
+                <button class="port-btn" type="button" role="tab" id="tab-04" aria-controls="panel-04" aria-selected="false" tabindex="-1" data-port="04">
+                  <span class="port-led" aria-hidden="true"></span>
+                  <svg class="rj45-jack" viewBox="0 0 40 32" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#0d0b09" stroke="#625548" stroke-width="1.5"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#211c17"/>
+                    <path d="M13 8v6M16 8v6M19 8v6M22 8v6M25 8v6M28 8v6" stroke="#d49b4b" stroke-width="1.4"/>
+                  </svg>
+                  <span class="port-num">04</span>
+                  <span class="port-label">Homelab &amp; Racks</span>
+                </button>
+
+                <button class="port-btn" type="button" role="tab" id="tab-05" aria-controls="panel-05" aria-selected="false" tabindex="-1" data-port="05">
+                  <span class="port-led" aria-hidden="true"></span>
+                  <svg class="rj45-jack" viewBox="0 0 40 32" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#0d0b09" stroke="#625548" stroke-width="1.5"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#211c17"/>
+                    <path d="M13 8v6M16 8v6M19 8v6M22 8v6M25 8v6M28 8v6" stroke="#d49b4b" stroke-width="1.4"/>
+                  </svg>
+                  <span class="port-num">05</span>
+                  <span class="port-label">Platform &amp; Infra</span>
+                </button>
+
+                <button class="port-btn" type="button" role="tab" id="tab-06" aria-controls="panel-06" aria-selected="false" tabindex="-1" data-port="06">
+                  <span class="port-led" aria-hidden="true"></span>
+                  <svg class="rj45-jack" viewBox="0 0 40 32" aria-hidden="true">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#0d0b09" stroke="#625548" stroke-width="1.5"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#211c17"/>
+                    <path d="M13 8v6M16 8v6M19 8v6M22 8v6M25 8v6M28 8v6" stroke="#d49b4b" stroke-width="1.4"/>
+                  </svg>
+                  <span class="port-num">06</span>
+                  <span class="port-label">Offline</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="rack-ear rack-ear--right" aria-hidden="true">
+              <span class="rack-screw"></span>
+              <span class="rack-screw"></span>
+            </div>
+          </div>
+
+          <svg class="cable-layer" id="cable-layer" aria-hidden="true">
+            <path id="cable-shadow" fill="none" stroke="rgba(28, 24, 20, 0.22)" stroke-width="9" stroke-linecap="round" />
+            <path id="cable-outer" fill="none" stroke="#8a3d14" stroke-width="8" stroke-linecap="round" />
+            <path id="cable-inner" fill="none" stroke="#d47a38" stroke-width="4.5" stroke-linecap="round" />
+            <rect id="plug-top" width="16" height="12" rx="2.5" fill="#c66a2b" stroke="#1c1814" stroke-width="1.5" />
+            <rect id="plug-bottom" width="16" height="12" rx="2.5" fill="#c66a2b" stroke="#1c1814" stroke-width="1.5" />
+          </svg>
+
+          <div class="readout-tray">
+            <div class="readout-bar">
+              <div class="readout-input">
+                <span class="input-jack-wrap" id="readout-jack" aria-hidden="true">
+                  <span class="input-led"></span>
+                  <svg width="24" height="18" viewBox="0 0 40 32">
+                    <rect x="2" y="2" width="36" height="28" rx="4" fill="#1c1814" stroke="#665a4e" stroke-width="2"/>
+                    <path d="M10 8h20v12h-4v4H14v-4h-4V8Z" fill="#3a3128"/>
+                  </svg>
+                </span>
+                <span class="readout-code" id="readout-code">01 / AI SYSTEMS</span>
+              </div>
+              <span class="status-stamp" id="readout-stamp">CISCO &middot; SENIOR TECH LEAD</span>
+            </div>
+
+            <div class="readout-panel" role="tabpanel" id="panel-01" aria-labelledby="tab-01" data-code="01 / AI SYSTEMS" data-stamp="CISCO · SENIOR TECH LEAD" data-stamp-tone="bottle">
+              <div class="readout-grid">
+                <div>
+                  <h3>Verification loops for coding agents</h3>
+                  <p>
+                    Writing code is cheap now. Knowing whether a generated change actually holds up is the hard part. At Cisco, I work on AI systems architecture and infrastructure where reliability matters more than a clean demo.
+                  </p>
+                  <p>
+                    I&rsquo;m documenting what teams can safely delegate to coding agents, where deterministic guardrails belong, and what independent evidence proves a task is done.
+                  </p>
+                </div>
+                <aside class="readout-aside">
+                  <p class="aside-label">Focus</p>
+                  <ul class="aside-list">
+                    <li>Independent verification and eval contracts</li>
+                    <li>Deterministic guardrails over model trust</li>
+                    <li>Returned from management to hands-on engineering</li>
+                  </ul>
+                  <p class="margin-quip">&ldquo;Done&rdquo; is a claim, not proof.</p>
+                </aside>
+              </div>
+            </div>
+
+            <div class="readout-panel" role="tabpanel" id="panel-02" aria-labelledby="tab-02" hidden data-code="02 / LLM OBSERVABILITY" data-stamp="MSC RESEARCH · IN PROGRESS" data-stamp-tone="bottle">
+              <div class="readout-grid">
+                <div>
+                  <h3>Diagnosing LLM serving latency under load</h3>
+                  <p>
+                    For my MSc in Artificial Intelligence at the University of Liverpool, I&rsquo;m studying end-to-end observability for production LLM serving: TTFT, TPOT, throughput SLOs, and failure attribution.
+                  </p>
+                  <p>
+                    How do you separate internal KV cache pressure from external GPU contention? Before adding a second GPU, I&rsquo;m building single-GPU baselines to see which signals actually isolate the two.
+                  </p>
+                </div>
+                <aside class="readout-aside">
+                  <p class="aside-label">Status</p>
+                  <ul class="aside-list">
+                    <li>University of Liverpool (in progress)</li>
+                    <li>Local experiments on Titan</li>
+                    <li>Negative results published alongside findings</li>
+                  </ul>
+                  <p class="margin-quip">Single GPU first. Two GPUs hide what broke.</p>
+                </aside>
+              </div>
+            </div>
+
+            <div class="readout-panel" role="tabpanel" id="panel-03" aria-labelledby="tab-03" hidden data-code="03 / AUTOMATION" data-stamp="SCRIPT IT ONCE" data-stamp-tone="warm">
+              <div class="readout-grid">
+                <div>
+                  <h3>Automate the toil, keep the judgment</h3>
+                  <p>
+                    If a task repeats predictably, I&rsquo;d rather wire it once than think about it every week. That runs from CI/CD pipelines to <a href="https://github.com/rafaelcpalmeida/nodemcu-garage-lights">a reed switch and relay</a> on the garage lights, a lid-close hook that updated Slack in 2018, and recurring Amazon orders for household staples.
+                  </p>
+                  <p>
+                    Less time spent on routine chores leaves more room for work that actually needs human judgment.
+                  </p>
+                </div>
+                <aside class="readout-aside">
+                  <p class="aside-label">Rules of thumb</p>
+                  <ul class="aside-list">
+                    <li>Automate collection, checks, and toil</li>
+                    <li>Set explicit stop conditions</li>
+                    <li>Keep human authorship on anything public</li>
+                  </ul>
+                  <p class="margin-quip">Two clicks too many, and it gets scripted.</p>
+                </aside>
+              </div>
+            </div>
+
+            <div class="readout-panel" role="tabpanel" id="panel-04" aria-labelledby="tab-04" hidden data-code="04 / HOMELAB & RACKS" data-stamp="HOMELAB · BARE METAL" data-stamp-tone="warm">
+              <div class="readout-grid">
+                <div>
+                  <h3>10-inch mini rack, Titan, and bare-metal K8s</h3>
+                  <p>
+                    At home, a 10-inch rack holds a 12-port patch panel, an 8-port switch, a ThinkCentre, and two Dell OptiPlex micros. It sits next to Titan, my local GPU workstation, right beside a wooden wine rack.
+                  </p>
+                  <p>
+                    Earlier, at Deeper Insights, Diogo and I built our first bare-metal Kubernetes inference rack from scratch. We crimped our own cables, started on two RTX 3060s (I kept one), moved through 4090s, and reached an A100.
+                  </p>
+                </div>
+                <aside class="readout-aside">
+                  <p class="aside-label">Hardware lineage</p>
+                  <ul class="aside-list">
+                    <li>Pentium 4 (2003&ndash;04) &rarr; bare-metal K8s &rarr; Titan</li>
+                    <li>10&Prime; 8U RackMate T1 + ThinkCentre + 2&times; OptiPlex 7070</li>
+                    <li>Hand-crimped patch cables</li>
+                  </ul>
+                  <p class="margin-quip">Cloud is great until you want to hear the fans.</p>
+                </aside>
+              </div>
+            </div>
+
+            <div class="readout-panel" role="tabpanel" id="panel-05" aria-labelledby="tab-05" hidden data-code="05 / PLATFORM & INFRA" data-stamp="CLOUD · K8S · TOOLING" data-stamp-tone="bottle">
+              <div class="readout-grid">
+                <div>
+                  <h3>Cloud infrastructure, GitOps, and shared tooling</h3>
+                  <p>
+                    Before focusing on AI systems, I spent years building the platform layer underneath engineering teams. That meant AWS and Terraform, Kubernetes and GitOps (Helm, ArgoCD), CI/CD pipelines, security, and observability.
+                  </p>
+                  <p>
+                    The work that holds up is shared tooling teams actually reuse: standardized CI runners, automated semantic releases, and safe secret handling. Put guardrails in the pipeline instead of burying them in docs.
+                  </p>
+                </div>
+                <aside class="readout-aside">
+                  <p class="aside-label">Track record</p>
+                  <ul class="aside-list">
+                    <li>AWS, Terraform, Docker &amp; Kubernetes</li>
+                    <li>GitOps, CI/CD, semantic releases &amp; security</li>
+                    <li>Shared runners, tests &amp; operational defaults</li>
+                  </ul>
+                  <p class="margin-quip">Good tooling outlasts the ticket that needed it.</p>
+                </aside>
+              </div>
+            </div>
+
+            <div class="readout-panel" role="tabpanel" id="panel-06" aria-labelledby="tab-06" hidden data-code="06 / OFFLINE" data-stamp="WINE · BEER · WHISKY" data-stamp-tone="warm">
+              <div class="readout-grid">
+                <div>
+                  <h3>Wine, beer, fire, and grammar</h3>
+                  <p>
+                    Off the clock, I make wine with my father-in-law (a farmer with his own label), cook barbecues for 15&ndash;30 people, and drink good whisky. I also started my own craft beer brand, <a href="https://cervejaordem.pt">Ordem</a>, currently paused while raising young kids.
+                  </p>
+                  <p>
+                    I&rsquo;m pedantic about details and grammar (yes, I once wrote a <a href="https://github.com/rafaelcpalmeida/slack-grammar-nazi-bot">Slack grammar bot</a>).
+                  </p>
+                </div>
+                <aside class="readout-aside">
+                  <p class="aside-label">Outside code</p>
+                  <ul class="aside-list">
+                    <li>Family winemaking in Northern Portugal</li>
+                    <li><a href="https://cervejaordem.pt">cervejaordem.pt</a> (paused for now)</li>
+                    <li>Barbecues for 15&ndash;30 guests &amp; whisky</li>
+                  </ul>
+                  <p class="margin-quip">Yes, I noticed the missing comma.</p>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <h2 id="writing-title">Writing</h2>
+            <p class="section-sub">Earlier articles from DEV.to, Hackernoon, Medium, and XING Engineering. New notes land here and via <a href="./feed.xml">RSS</a>.</p>
+          </div>
+        </div>
+
+        <ul class="ledger">
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2022-01-18">2022-01-18</time>
+            <a class="ledger-title" href="https://rafaelcpalmeida.medium.com/safely-handle-secrets-on-your-gitops-flow-using-argocd-and-helm-649d48deaebd">
+              Safely handle secrets on your GitOps flow using ArgoCD and Helm<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Medium</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2020-11-25">2020-11-25</time>
+            <a class="ledger-title" href="https://dev.to/rafaelcpalmeida/managing-multiple-git-configurations-1gdh">
+              Managing multiple Git configurations<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">DEV.to</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2019-10-02">2019-10-02</time>
+            <a class="ledger-title" href="https://dev.to/sword-health/seamless-ci-cd-with-jenkins-helm-and-kubernetes-5e00">
+              Seamless CI/CD with Jenkins + Helm and Kubernetes<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">DEV.to</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2019-07-25">2019-07-25</time>
+            <a class="ledger-title" href="https://dev.to/rafaelcpalmeida/enhancing-your-git-commit-messages-3mk7">
+              Enhancing your Git commit messages<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">DEV.to</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2018-10-24">2018-10-24</time>
+            <a class="ledger-title" href="https://hackernoon.com/automate-your-slack-interactions-941237535c48">
+              Automate your Slack interactions<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Hackernoon</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2018-10-05">2018-10-05</time>
+            <a class="ledger-title" href="https://tech.new-work.se/using-ruby-on-rails-5-2-active-storage-598982e99fb1">
+              Using Ruby on Rails 5.2 Active Storage<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">XING Engineering</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2018-02-19">2018-02-19</time>
+            <a class="ledger-title" href="https://hackernoon.com/what-ive-learned-from-organizing-a-tech-conf-78b2112def6f">
+              What I&rsquo;ve learned from organizing a Tech Conf<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Hackernoon &middot; Hello World</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2017-12-29">2017-12-29</time>
+            <a class="ledger-title" href="https://hackernoon.com/symmetric-and-asymmetric-encryption-5122f9ec65b1">
+              Symmetric and asymmetric encryption<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">Hackernoon</span>
+          </li>
+          <li class="ledger-row">
+            <time class="ledger-date" datetime="2017-12-04">2017-12-04</time>
+            <a class="ledger-title" href="https://dev.to/rafaelcpalmeida/http-methods-and-why-you-should-be-using-them-on-your-api-4bfh">
+              HTTP Methods and why you should be using them on your API<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+            </a>
+            <span class="ledger-venue">DEV.to</span>
+          </li>
+        </ul>
+
+        <a class="inline-action" href="./about/#talks">
+          <span>Talks &amp; workshops archive</span>
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9M8.5 4l4 4-4 4"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="shell about-preview">
+        <div>
+          <h2 id="about-title" style="margin-bottom: 18px;">About</h2>
+          <div class="prose">
+            <p>
+              I got into computing by taking apart a Pentium 4 and writing Visual Basic and PHP in high school. Since then I&rsquo;ve worked across web platforms, cloud infrastructure, CI/CD, security, bare-metal Kubernetes, and observability. After trying people management, I returned to hands-on engineering.
+            </p>
+          </div>
+          <a class="inline-action" href="./about/">
+            <span>Full background and talks archive</span>
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9M8.5 4l4 4-4 4"/></svg>
+          </a>
+        </div>
+
+        <figure class="lab-pass">
+          <span class="lab-pass-clip" aria-hidden="true"></span>
+          <img src="./assets/profile.jpg" alt="Portrait of Rafael Almeida" width="800" height="800" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>&copy; 2027 Rafael Almeida</span>
+    <div class="footer-links">
+      <a href="https://x.com/rafaelcpalmeida">X</a>
+      <a href="https://github.com/rafaelcpalmeida">GitHub</a>
+      <a href="https://www.linkedin.com/in/rafaelcpalmeida">LinkedIn</a>
+      <a href="mailto:rafael@rafaelalmeida.pt">Email</a>
+      <a href="./feed.xml">
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM3.5 7.5a5 5 0 0 1 5 5M3.5 3.5a9 9 0 0 1 9 9"/></svg>
+        <span>RSS</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
